@@ -1,0 +1,8 @@
+accounting_timezone: UTC
+fee_tolerance_usdc: 0.50
+random_seed: 42
+payment_count: 200
+primary_asset: USDC
+network: ethereum-sepolia
+s3_bucket: sumanth-stablecoin-recon-raw-2026
+s3_prefix: raw/

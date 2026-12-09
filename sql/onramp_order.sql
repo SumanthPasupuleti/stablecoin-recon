@@ -1,0 +1,20 @@
+CREATE TABLE onramp_order (
+  order_id               TEXT PRIMARY KEY,
+  provider               TEXT NOT NULL,
+  bank_reference         TEXT,
+  fiat_currency          TEXT NOT NULL,
+  fiat_amount            NUMERIC(38,2) NOT NULL,
+  provider_fee_fiat      NUMERIC(38,2) NOT NULL DEFAULT 0,
+  quoted_rate            NUMERIC(18,8),
+  executed_rate          NUMERIC(18,8),
+  asset                  TEXT NOT NULL,
+  network                TEXT NOT NULL,
+  token_contract         TEXT NOT NULL,
+  asset_amount_expected  NUMERIC(38,6) NOT NULL,
+  destination_addr       TEXT NOT NULL,
+  created_at_utc         TIMESTAMPTZ NOT NULL,
+  settled_at_utc         TIMESTAMPTZ,
+  status                 TEXT NOT NULL,
+  tx_hash                TEXT,
+  raw_record             JSONB NOT NULL
+);
